@@ -15,6 +15,14 @@
 
 새 강의 자료는 이 표에 계속 추가돼요.
 
+## 🪐 태양계 코너
+
+태양계를 좋아하는 5~7세 아이와 만들고, 재고, 관찰하는 자료예요. **[태양계 코너 들어가기](solar-system/README.md)**
+
+- 🚀 [8회 수업안](solar-system/lesson-plan.md): 크기, 거리, 낮과 밤, 달, 구덩이 실험, 숫자 탐정, 발표회
+- 🖨️ [인쇄용 PDF](solar-system/solar-system-pack.pdf): 수업안, 천체 카드 12장, 실제 비율 행성 원, 기록지
+- 🔎 [자료 모음](solar-system/resources.md): 무료 사이트, 활동지, 별 보는 도구
+
 ## 🎬 영상으로 다시 보기
 
 - **강의 영상 · 전시물에서 탐구로** — 국립과천과학관 Sci-POP 활용 사례발표 (초·중·고 선생님용) ▶ https://youtu.be/33AOV8M7bAM
