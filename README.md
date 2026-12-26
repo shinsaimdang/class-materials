@@ -8,6 +8,7 @@
 | 날짜 | 강의 · 발표 | 대상 | 자료 |
 |---|---|---|---|
 | 2026.12 | 전시물이 탐구가 된다 — 과학관 Sci-POP 활용 사례 발표 | 초·중·고 선생님 | [발표 자료 보기·내려받기](https://shinsaimdang.github.io/scipop/) · [저장소](https://github.com/shinsaimdang/scipop) |
+| 2026.12 | 유아 수학 심화 자료 모음 (5세 안팎) | 학부모·선생님 | [자료 보기](early-math/README.md) · [PDF 내려받기](early-math/early-math-resources.pdf) |
 
 새 강의 자료는 이 표에 계속 추가돼요.
 
