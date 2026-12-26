@@ -9,6 +9,7 @@
 |---|---|---|---|
 | 2026.12 | 전시물이 탐구가 된다 — 과학관 Sci-POP 활용 사례 발표 | 초·중·고 선생님 | [발표 자료 보기·내려받기](https://shinsaimdang.github.io/scipop/) · [저장소](https://github.com/shinsaimdang/scipop) |
 | 2026.12 | 유아 수학 심화 자료 모음 (5세 안팎) | 학부모·선생님 | [자료 보기](early-math/README.md) · [PDF 내려받기](early-math/early-math-resources.pdf) |
+| 2026.12 | 첫 1주일 탐색 수업안: 수학과 과학 (5~7세, 하루 2시간) | 학부모·선생님 | [수업안 보기](early-math/first-week/README.md) · [PDF 내려받기](early-math/first-week/first-week-plan.pdf) |
 
 새 강의 자료는 이 표에 계속 추가돼요.
 

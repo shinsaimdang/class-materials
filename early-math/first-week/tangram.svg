@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-5 -5 410 410" width="410" height="410" role="img" aria-label="정사각형을 일곱 조각으로 나눈 칠교 도안">
+<rect x="-5" y="-5" width="410" height="410" fill="#fff"/>
+<polygon points="0,0 400,0 200,200" fill="#f4a261" stroke="#222" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="0,0 200,200 0,400" fill="#2a9d8f" stroke="#222" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="400,400 200,400 400,200" fill="#e9c46a" stroke="#222" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="400,0 400,200 300,100" fill="#e76f51" stroke="#222" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="300,100 400,200 300,300 200,200" fill="#8ab17d" stroke="#222" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="200,200 300,300 100,300" fill="#c08497" stroke="#222" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="0,400 200,400 300,300 100,300" fill="#6d9dc5" stroke="#222" stroke-width="2" stroke-linejoin="round"/>
+</svg>
