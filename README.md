@@ -1,46 +1,48 @@
 # 이성은의 수업 자료실 📚
 
-**질문하는 과학자, 연결하는 교육자.**<br>
-강의에서 함께 본 자료와 영상을 모아 두는 곳이에요. 누구나 보고 내려받을 수 있어요.
+**질문하는 과학자, 연결하는 교육자.**
 
-## 강의별 자료
+수업에 바로 쓸 수 있는 **수학·과학 수업안, 카드, 활동지, 강의 영상**을 모아 둔 곳이에요. 유아부터 중등까지, 선생님과 학부모님 누구나 가입 없이 보고 무료로 내려받을 수 있어요.
 
-| 날짜 | 강의 · 발표 | 대상 | 자료 |
-|---|---|---|---|
-| 2026.12 | 전시물이 탐구가 된다 — 과학관 Sci-POP 활용 사례 발표 | 초·중·고 선생님 | [발표 자료 보기·내려받기](https://shinsaimdang.github.io/scipop/) · [저장소](https://github.com/shinsaimdang/scipop) |
-| 2026.12 | 유아 수학 심화 자료 모음 (5세 안팎) | 학부모·선생님 | [자료 보기](early-math/README.md) · [PDF 내려받기](early-math/early-math-resources.pdf) |
-| 2026.12 | 첫 1주일 탐색 수업안: 수학과 과학 (5~7세, 하루 2시간) | 학부모·선생님 | [수업안 보기](early-math/first-week/README.md) · [PDF 내려받기](early-math/first-week/first-week-plan.pdf) |
-| 2026.12 | 주산 첫걸음 안내 (5~7세) | 학부모·선생님 | [안내서 보기](early-math/abacus/README.md) · [PDF 내려받기](early-math/abacus/abacus-guide.pdf) |
-| 2026.12 | 초등 수학 교육과정 카드 1~6학년 (2022 개정) | 학부모·선생님 | [카드 보기](elementary-math/README.md) · [PDF 내려받기](elementary-math/elementary-math-cards.pdf) |
+## 무엇을 찾으세요?
 
-새 강의 자료는 이 표에 계속 추가돼요.
+| 이런 때 | 자료 | 대상 | 분량 | 내려받기 |
+|---|---|---|---|---|
+| 학년별 수학 단원과 성취기준을 한눈에 보고 싶을 때 | **[초등 수학 교육과정 카드](elementary-math/README.md)** (2022 개정) | 초1~6 | 학년마다 카드 1장 | [PDF&nbsp;7쪽](elementary-math/elementary-math-cards.pdf?raw=true) |
+| 태양계 수업을 준비할 때 | **[태양계 탐험 8회 수업안](solar-system/README.md)** | 5~7세 | 50분씩 8회 | [PDF&nbsp;16쪽](solar-system/solar-system-pack.pdf?raw=true) |
+| 첫 수업에 바로 쓸 활동지와 교구가 필요할 때 | **[첫날 수업 자료](early-math/first-day/README.md)** (수학·주산·과학) | 5~7세 | 2시간 1회 | [PDF&nbsp;11쪽](early-math/first-day/first-day-pack.pdf?raw=true) |
+| 첫 주 동안 아이의 관심사를 알아볼 때 | **[첫 1주일 탐색 수업안](early-math/first-week/README.md)** (수학과 과학) | 5~7세 | 2시간씩 5일 | [PDF&nbsp;9쪽](early-math/first-week/first-week-plan.pdf?raw=true) |
+| 주판을 처음 가르칠 때 | **[주산 첫걸음 안내](early-math/abacus/README.md)** | 5~7세 | 5단계 | [PDF&nbsp;3쪽](early-math/abacus/abacus-guide.pdf?raw=true) |
+| 무료 수학 놀이와 퍼즐을 찾을 때 | **[유아 수학 심화 자료 모음](early-math/README.md)** | 5세 안팎 | 골라 쓰는 링크 모음 | [PDF&nbsp;2쪽](early-math/early-math-resources.pdf?raw=true) |
+| 과학관 전시물로 탐구 수업을 할 때 | **[과학관 Sci-POP 활용 사례 발표](https://shinsaimdang.github.io/scipop/)** | 초·중·고 선생님 | 발표 자료 | [저장소](https://github.com/shinsaimdang/scipop) |
 
-## 🪐 태양계 코너
+## 미리 보기
 
-태양계를 좋아하는 5~7세 아이와 만들고, 재고, 관찰하는 자료예요. **[태양계 코너 들어가기](solar-system/README.md)**
+| 초등 수학 교육과정 카드 | 태양계 크기 비교 | 주판으로 놓은 수 |
+|:---:|:---:|:---:|
+| [<img src="elementary-math/cards/grade1.png" width="260" alt="1학년 수학 카드">](elementary-math/README.md) | [<img src="solar-system/images/sizes.svg" width="260" alt="지구를 1로 했을 때 행성과 태양의 크기">](solar-system/README.md) | [<img src="early-math/abacus/numbers.svg" width="260" alt="주판에 0부터 9까지 놓은 모습">](early-math/abacus/README.md) |
 
-- 🚀 [8회 수업안](solar-system/lesson-plan.md): 크기, 거리, 낮과 밤, 달, 구덩이 실험, 숫자 탐정, 발표회
-- 🖨️ [인쇄용 PDF](solar-system/solar-system-pack.pdf): 수업안, 천체 카드 12장, 실제 비율 행성 원, 기록지
-- 🔎 [자료 모음](solar-system/resources.md): 무료 사이트, 활동지, 별 보는 도구
+## 이렇게 쓰세요
 
-## 🎬 영상으로 다시 보기
+1. 위 표에서 **자료 이름**을 누르면 내용을 바로 볼 수 있어요.
+2. **PDF**를 누르면 인쇄용 파일이 내려받아져요.
+3. 수업안에는 준비물, 아이에게 던질 질문, 어려워하거나 쉬워할 때 바꾸는 방법이 함께 있어요. 우리 반에 맞는 것만 골라 쓰셔도 돼요.
 
-- **강의 영상 · 전시물에서 탐구로** — 국립과천과학관 Sci-POP 활용 사례발표 (초·중·고 선생님용) ▶ https://youtu.be/33AOV8M7bAM
-- 초등 · Sci-POP 힘과 운동 ▶ https://youtu.be/aN3y8Yktr54
-- 초등 · 힘과 움직임 강의 ▶ https://youtu.be/ltj84LUOMQk
-- 중등 · 전기와 에너지 강의 ▶ https://youtu.be/EOZEAAp46bY
+## 🎬 강의 영상
 
-## 자료 내려받는 법
+| 대상 | 영상 |
+|---|---|
+| 초·중·고 선생님 | [전시물에서 탐구로: 국립과천과학관 Sci-POP 활용 사례발표](https://youtu.be/33AOV8M7bAM) |
+| 초등 | [힘과 운동: Sci-POP](https://youtu.be/aN3y8Yktr54) |
+| 초등 | [힘과 움직임](https://youtu.be/ltj84LUOMQk) |
+| 중등 | [전기와 에너지](https://youtu.be/EOZEAAp46bY) |
 
-1. 위 표에서 **발표 자료 보기·내려받기**를 눌러요.
-2. 안내 페이지에서 **바로 보기** 또는 **파일로 내려받기**를 골라요.
-3. 내려받은 파일은 크롬·엣지 같은 인터넷 창으로 열면 돼요.
+더 많은 영상은 유튜브 [21세기 신사임당의 과학 서재](https://www.youtube.com/@21세기신사임당)에 있어요.
 
-## 더 알아보기
+## ⭐ 도움이 되셨다면
 
-- 유튜브 [21세기 신사임당의 과학 서재](https://www.youtube.com/@21세기신사임당)
-- 강사 소개 [github.com/shinsaimdang](https://github.com/shinsaimdang)
+화면 위쪽의 **Star**를 눌러 주세요. 내 별 목록에 담겨서 다음에 다시 찾기 쉬워요. (깃허브 로그인이 필요해요.) 새 자료는 이 화면에 계속 추가돼요.
 
-## 연락
+수업에 써 보신 이야기나 고칠 점은 메일로 알려 주세요.
 
-📧 [aqua0202@snu.ac.kr](mailto:aqua0202@snu.ac.kr)
+📧 [aqua0202@snu.ac.kr](mailto:aqua0202@snu.ac.kr) · 강사 소개 [github.com/shinsaimdang](https://github.com/shinsaimdang)
