@@ -16,6 +16,19 @@
 | 무료 수학 놀이와 퍼즐을 찾을 때 | **[유아 수학 심화 자료 모음](early-math/README.md)** | 5세 안팎 | 골라 쓰는 링크 모음 | [PDF&nbsp;2쪽](early-math/early-math-resources.pdf?raw=true) |
 | 과학관 전시물로 탐구 수업을 할 때 | **[과학관 Sci-POP 활용 사례 발표](https://shinsaimdang.github.io/scipop/)** | 초·중·고 선생님 | 발표 자료 | [저장소](https://github.com/shinsaimdang/scipop) |
 
+## 👪 학부모님께: 아이와 함께 보는 탐구 수업 영상
+
+유튜브 **[신사임당의 영재 탐구실](https://www.youtube.com/@신사임당의영재탐구실)** 채널에는 깊이 생각하기를 좋아하는 유아를 위한 수학·과학 탐구 수업이 있어요. 답을 외우기보다 규칙을 찾고 까닭을 말해 봐요. 처음이면 **기본편**(5~7세)부터, 더 깊이 생각해 보고 싶으면 **심화수업**을 골라 주세요.
+
+| 영상 | 아이가 하는 일 | 길이 | 재생목록 |
+|---|---|---|---|
+| **기본편 수학** · [30의 3은 몇일까?](https://youtu.be/pN2Xhtf6OTQ) | 바둑돌과 주판으로 자릿값 배우기 | 11분 42초 | [더 보기](https://www.youtube.com/playlist?list=PLRmdAA8IZo8E) |
+| **기본편 과학** · [태양계 가족을 만나요!](https://youtu.be/OFBOtlHyDZA) | 행성 이름과 차례를 카드와 몸으로 익히기 | 8분 49초 | [더 보기](https://www.youtube.com/playlist?list=PLIhKvO5l7fIU) |
+| **심화수업 수학** · [왜 늘 9씩 커질까?](https://youtu.be/u0WMlUAMgLE) | 돌을 옮기며 규칙을 찾고 까닭 말하기 | 15분 20초 | [더 보기](https://www.youtube.com/playlist?list=PLeTQs49XvcgM) |
+| **심화수업 과학** · [금성이 왜 더 뜨거울까?](https://youtu.be/A2Ng6qOyMPk) | 태양계 자료로 주장이 맞는지 검사하기 | 12분 34초 | [더 보기](https://www.youtube.com/playlist?list=PLBupFDedGpOk) |
+
+영상과 함께 쓰는 활동지와 보는 방법은 [유아 수학 자료](early-math/README.md#아이와-함께-보는-탐구-수업-영상)에 있어요.
+
 ## 미리 보기
 
 | 초등 수학 교육과정 카드 | 태양계 크기 비교 | 주판으로 놓은 수 |

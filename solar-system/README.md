@@ -43,6 +43,7 @@
 
 ## 함께 쓰면 좋은 자료
 
+- 유튜브 [신사임당의 영재 탐구실](https://www.youtube.com/@신사임당의영재탐구실): 아이와 함께 보는 태양계 수업 영상이 있어요. 기본편 [태양계 가족을 만나요!](https://youtu.be/OFBOtlHyDZA)는 1회 카드 나누기와, 심화수업 [금성이 왜 더 뜨거울까?](https://youtu.be/A2Ng6qOyMPk)는 7회 숫자 탐정과 이어져요.
 - [첫 1주일 탐색 수업안](../early-math/first-week/README.md): 2일차 그림자 활동이 4회, 5회와 이어져요.
 - [유아 수학 심화 자료 모음](../early-math/README.md): 큰 수와 자릿값 놀이가 거리 읽기와 이어져요.
 
