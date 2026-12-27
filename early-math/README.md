@@ -4,6 +4,8 @@
 
 📄 **[인쇄용 PDF 내려받기](early-math-resources.pdf)** (이 페이지와 같은 내용)
 
+🌱 **[첫날 수업 자료](first-day/README.md)** (수학·주산·과학 2시간, 인쇄용 PDF)
+
 🗓️ **[첫 1주일 탐색 수업안](first-week/README.md)** (수학과 과학, 하루 2시간씩 5일)
 
 🧮 **[주산 첫걸음 안내](abacus/README.md)** (주판 읽는 법, 배우는 순서, 놀이와 연구 결과)
