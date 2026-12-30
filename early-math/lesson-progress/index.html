@@ -4,86 +4,144 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>JS 수학·과학 수업 진도표</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;500;700&display=swap">
 <style>
-:root{--bg:#f6f7fb;--card:#fff;--ink:#1c2340;--sub:#58607d;--line:#dfe3ef;--num:#2b4a9b;--math:#2b4a9b;--aba:#9a4a12;--sci:#1c6b57}
-@media(prefers-color-scheme:dark){:root{--bg:#12162a;--card:#1b2140;--ink:#eef0fa;--sub:#aab1cf;--line:#323a61;--num:#9db7ff;--math:#9db7ff;--aba:#f2b184;--sci:#7fd6bd}}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Pretendard","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
-main{max-width:820px;margin:0 auto;padding:40px 20px 64px}
-h1{font-size:clamp(26px,6vw,36px);line-height:1.3;margin:0 0 8px}
-h2{font-size:22px;margin:44px 0 14px}
-.lead{color:var(--sub);margin:0}
-article{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;margin:0 0 16px}
-h3{margin:0 0 10px;font-size:20px;color:var(--num)}
-dl{margin:0;display:grid;grid-template-columns:104px 1fr;gap:10px 16px}
-dt{font-weight:700}dd{margin:0}
-.m{color:var(--math)}.a{color:var(--aba)}.s{color:var(--sci)}
-.wait{color:var(--sub)}
-a{color:var(--num)}
-table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line)}
-th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left}
-thead th{color:var(--sub);font-size:15px}
-td.c,th.c{text-align:center;white-space:nowrap;width:44px}
-td.k{font-weight:700;white-space:nowrap}
-td.on{color:var(--num);font-weight:700}
-footer{margin-top:36px;color:var(--sub);font-size:15px}
-@media(max-width:520px){dl{grid-template-columns:1fr;gap:2px}dd{margin-bottom:10px}article{padding:18px}th,td{padding:9px 7px;font-size:16px}td.c,th.c{width:34px}}
+:root{color-scheme:light;--ink:#1d2a4d;--sub:#5b6684;--line:#dbe2f2;--sky:#1d55c4;--math:#c2410c;--math-bg:#fff1e6;--aba:#8a5a00;--aba-bg:#fff7d6;--sci:#1a55bd;--sci-bg:#e8f1ff;--etc:#4a5573;--etc-bg:#f2f4fa}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--ink);font:400 17px/1.6 "Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+header{color:#fff;text-align:center;padding:40px 16px 30px;background:
+radial-gradient(circle at 8% 24%,#fff 0 1.5px,transparent 2.5px),radial-gradient(circle at 19% 62%,#fff 0 1px,transparent 2px),radial-gradient(circle at 68% 18%,#fff 0 1.5px,transparent 2.5px),radial-gradient(circle at 83% 40%,#fff 0 1px,transparent 2px),radial-gradient(circle at 94% 16%,#fff 0 1.5px,transparent 2.5px),radial-gradient(circle at 97% 76%,#fff 0 1px,transparent 2px),
+linear-gradient(170deg,#17409f,#2a6fe0)}
+h1,h2,.no,thead th{font-family:Jua,"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-weight:400}
+h1{font-size:clamp(30px,6vw,48px);line-height:1.2;margin:0 0 8px}
+header p{margin:0 auto;max-width:36em}
+.planets{list-style:none;display:flex;justify-content:center;align-items:flex-end;gap:clamp(4px,2vw,26px);margin:26px auto 0;padding:0;max-width:960px}
+.planets li{display:flex;flex-direction:column;align-items:center;flex:0 1 auto;font-size:15px;line-height:1.35}
+.planets div{height:84px;display:flex;align-items:center}
+.planets img{display:block;width:100%;height:auto}
+.planets b{font:400 20px Jua,sans-serif;color:#ffe066}
+main{max-width:1180px;margin:0 auto;padding:36px 20px 24px}
+h2{font-size:28px;line-height:1.25;margin:0 0 14px}
+h2+.wrap{margin-bottom:48px}
+.wrap{border:1px solid var(--line);border-radius:18px;overflow:hidden}
+table{width:100%;border-collapse:collapse}
+th,td{padding:16px 18px;text-align:left;vertical-align:top;border-top:1px solid var(--line)}
+thead th{border-top:0;font-size:20px;line-height:1.2;padding-block:13px}
+.log td+td{border-left:1px solid var(--line)}
+.log thead .m{background:var(--math-bg);color:var(--math)}.log thead .a{background:var(--aba-bg);color:var(--aba)}.log thead .s{background:var(--sci-bg);color:var(--sci)}.log thead .e,.log thead .n{background:var(--etc-bg);color:var(--etc)}
+.log .n{width:84px;text-align:center}.log .m{width:36%}.log .a{width:15%}.log .s{width:23%}
+.no{font-size:24px;color:var(--sky);white-space:nowrap}
+ul{margin:0;padding:0;list-style:none}
+td li{padding-left:16px;position:relative}
+td li+li{margin-top:5px}
+td li::before{content:"";position:absolute;left:0;top:.66em;width:7px;height:7px;border-radius:50%;background:currentColor;opacity:.45}
+td.m li::before{color:var(--math)}td.a li::before{color:var(--aba)}td.s li::before{color:var(--sci)}
+blockquote{margin:10px 0 0;padding:12px 14px;border-radius:14px;background:var(--math-bg)}
+blockquote strong{display:block;font-size:18px;color:var(--math)}
+.none{color:var(--sub)}
+a{color:var(--sci);text-underline-offset:3px}
+.map th,.map td{padding:11px 16px;vertical-align:middle}
+.map thead th{background:var(--etc-bg);color:var(--etc);font-size:18px}
+.map tbody th{font-weight:700;width:104px;border-right:1px solid var(--line)}
+.map .c{width:68px;text-align:center;padding-inline:4px}
+.map i{display:inline-block;width:20px;height:20px;border-radius:50%;background:currentColor;vertical-align:middle}
+.map .m,.map .m i{color:var(--math)}.map .a{color:var(--aba)}.map .a i{color:#e0a100}.map .s,.map .s i{color:var(--sci)}
+.map tbody td:nth-last-child(4){color:var(--ink)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+footer{max-width:1180px;margin:0 auto;padding:0 20px 44px;color:var(--sub);font-size:14px}
+footer p{margin:0 0 6px}
+@media(max-width:760px){
+header{padding:30px 14px 24px;background:linear-gradient(170deg,#17409f,#2a6fe0)}header p{font-size:16px;text-wrap:balance}
+.planets{display:grid;grid-template-columns:repeat(4,1fr);gap:12px 8px;max-width:360px}
+.planets div{height:62px}.planets img{max-height:62px;width:auto;max-width:100%}
+main{padding:28px 14px 16px}h2{font-size:25px}
+.log{border:0;border-radius:0}
+.log thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.log table,.log tbody,.log tr,.log td{display:block;width:100%}
+.log tr{border:1px solid var(--line);border-radius:18px;overflow:hidden;margin-bottom:16px}
+.log td.n{width:100%;background:var(--sky);color:#fff;text-align:left;border:0;padding:9px 16px}
+.log td:not(.n){width:100%;display:grid;grid-template-columns:88px 1fr;padding:0;border-left:0}
+.log td:not(.n)::before{content:attr(data-l);font-weight:700;font-size:16px;padding:12px 8px 12px 12px}
+.log td>div{padding:12px 14px}
+.log td.m::before{background:var(--math-bg);color:var(--math)}.log td.a::before{background:var(--aba-bg);color:var(--aba)}.log td.s::before{background:var(--sci-bg);color:var(--sci)}.log td.e::before{background:var(--etc-bg);color:var(--etc)}
+.map th,.map td{padding:10px 8px}.map tbody th{width:66px}.map .c{width:42px}.map thead th{font-size:16px}
+}
 </style>
 </head>
 <body>
-<main>
+<header>
 <h1>JS 수학·과학 수업 진도표</h1>
-<p class="lead">JS와 함께하는 수업에서 한 활동을 회차마다 더해요.</p>
-
+<p>JS와 함께하는 수업에서 한 활동을 회차마다 한 줄씩 더해요.</p>
+<ol class="planets">
+<li><div style="max-width:38px"><img src="images/mercury.webp" alt=""></div><b>1</b>수성</li>
+<li><div style="max-width:54px"><img src="images/venus.webp" alt=""></div><b>2</b>금성</li>
+<li><div style="max-width:56px"><img src="images/earth.webp" alt=""></div><b>3</b>지구</li>
+<li><div style="max-width:46px"><img src="images/mars.webp" alt=""></div><b>4</b>화성</li>
+<li><div style="max-width:84px"><img src="images/jupiter.webp" alt=""></div><b>5</b>목성</li>
+<li><div style="max-width:150px"><img src="images/saturn.webp" alt=""></div><b>6</b>토성</li>
+<li><div style="max-width:66px"><img src="images/uranus.webp" alt=""></div><b>7</b>천왕성</li>
+<li><div style="max-width:64px"><img src="images/neptune.webp" alt=""></div><b>8</b>해왕성</li>
+</ol>
+</header>
+<main>
 <h2>회차별 활동</h2>
-<article>
-<h3>1회</h3>
-<dl>
-<dt class="m">수와 연산</dt><dd>1부터 1000경까지 세기. 행성의 순서로 덧셈하기: JS가 "수성 더하기 수성은 금성"이라고 말함. 첫 번째 행성과 두 번째 행성의 순서를 1+1=2로 연결한 것으로 보임</dd>
-<dt class="a">주산</dt><dd class="wait">-</dd>
-<dt class="s">과학</dt><dd>행성 책을 읽고 행성의 크기와 거리 이야기하기</dd>
-<dt>쓴 자료</dt><dd>집에 있는 행성 책</dd>
-</dl>
-</article>
-<article>
-<h3>2회</h3>
-<dl>
-<dt class="m">수와 연산</dt><dd>1부터 1경까지 세기, 수가 왜 늘 9씩 커지는지 규칙 찾기</dd>
-<dt class="a">주산</dt><dd>주판에 1~9 놓기</dd>
-<dt class="s">과학</dt><dd>태양계에서 우주까지, 지구를 1cm로 줄여 행성 크기 비교하기</dd>
-<dt>쓴 자료</dt><dd>영상: <a href="https://youtu.be/PpKT3PPu5lE">1부터 1경까지</a>, <a href="https://youtu.be/u0WMlUAMgLE">왜 늘 9씩 커질까?</a>, <a href="https://youtu.be/IFzBYOtNdlQ">지구를 1cm로 줄이면</a></dd>
-</dl>
-</article>
-<article>
-<h3>3회</h3>
-<dl>
-<dt class="m">수와 연산</dt><dd>숫자 쓰기, 세 자리 수까지 덧셈, 도미노로 1부터 해까지 커졌다 작아지는 수 읽기, 도미노 영상으로 100해까지 영어로 세기</dd>
-<dt class="a">주산</dt><dd>주판에 1~4 놓기, 5 놓기</dd>
-<dt class="s">과학</dt><dd>책을 읽으며 태양계 행성의 특징 이야기하기</dd>
-<dt>쓴 자료</dt><dd>주판, <a href="https://youtu.be/Q6DAT0e2VS8">도미노 영상</a>, <a href="https://youtu.be/v4DD75aFddM">영어 도미노 영상</a>, 태양계 책</dd>
-</dl>
-</article>
+<div class="wrap log">
+<table>
+<thead><tr><th class="n">회차</th><th class="m">수와 연산</th><th class="a">주산</th><th class="s">과학</th><th class="e">쓴 자료</th></tr></thead>
+<tbody>
+<tr>
+<td class="n no">1회</td>
+<td class="m" data-l="수와 연산"><div><ul><li>1부터 1000경까지 세기</li><li>행성의 순서로 덧셈하기</li></ul><blockquote><strong>"수성 더하기 수성은 금성"</strong>JS의 말이에요. 첫 번째 행성과 두 번째 행성의 순서를 1+1=2로 연결한 것으로 보여요.</blockquote></div></td>
+<td class="a" data-l="주산"><div class="none">-</div></td>
+<td class="s" data-l="과학"><div><ul><li>행성 책을 읽고 행성의 크기와 거리 이야기하기</li></ul></div></td>
+<td class="e" data-l="쓴 자료"><div><ul><li>집에 있는 행성 책</li></ul></div></td>
+</tr>
+<tr>
+<td class="n no">2회</td>
+<td class="m" data-l="수와 연산"><div><ul><li>1부터 1경까지 세기</li><li>수가 왜 늘 9씩 커지는지 규칙 찾기</li></ul></div></td>
+<td class="a" data-l="주산"><div><ul><li>주판에 1~9 놓기</li></ul></div></td>
+<td class="s" data-l="과학"><div><ul><li>태양계에서 우주까지</li><li>지구를 1cm로 줄여 행성 크기 비교하기</li></ul></div></td>
+<td class="e" data-l="쓴 자료"><div><ul><li>영상 <a href="https://youtu.be/PpKT3PPu5lE">1부터 1경까지</a></li><li>영상 <a href="https://youtu.be/u0WMlUAMgLE">왜 늘 9씩 커질까?</a></li><li>영상 <a href="https://youtu.be/IFzBYOtNdlQ">지구를 1cm로 줄이면</a></li></ul></div></td>
+</tr>
+<tr>
+<td class="n no">3회</td>
+<td class="m" data-l="수와 연산"><div><ul><li>숫자 쓰기</li><li>세 자리 수까지 덧셈</li><li>도미노로 1부터 해까지 커졌다 작아지는 수 읽기</li><li>도미노 영상으로 100해까지 영어로 세기</li></ul></div></td>
+<td class="a" data-l="주산"><div><ul><li>주판에 1~4 놓기</li><li>5 놓기</li></ul></div></td>
+<td class="s" data-l="과학"><div><ul><li>책을 읽으며 태양계 행성의 특징 이야기하기</li></ul></div></td>
+<td class="e" data-l="쓴 자료"><div><ul><li>주판, 태양계 책</li><li>영상 <a href="https://youtu.be/Q6DAT0e2VS8">도미노</a></li><li>영상 <a href="https://youtu.be/v4DD75aFddM">영어 도미노</a></li></ul></div></td>
+</tr>
+</tbody>
+</table>
+</div>
 
 <h2>영역별 진도</h2>
+<div class="wrap map">
 <table>
 <thead><tr><th>영역</th><th>활동</th><th class="c">1회</th><th class="c">2회</th><th class="c">3회</th></tr></thead>
 <tbody>
-<tr><td class="k">수</td><td>숫자 쓰기</td><td class="c"></td><td class="c"></td><td class="c on">✓</td></tr>
-<tr><td class="k">수</td><td>큰 수의 이름 (만, 억, 조, 경)</td><td class="c on">✓</td><td class="c on">✓</td><td class="c on">✓</td></tr>
-<tr><td class="k">수</td><td>큰 수의 이름 (해)</td><td class="c"></td><td class="c"></td><td class="c on">✓</td></tr>
-<tr><td class="k">수</td><td>영어로 큰 수 세기 (100해까지)</td><td class="c"></td><td class="c"></td><td class="c on">✓</td></tr>
-<tr><td class="k">수</td><td>늘 9씩 커지는 규칙 찾기</td><td class="c"></td><td class="c on">✓</td><td class="c"></td></tr>
-<tr><td class="k">연산</td><td>행성의 순서로 덧셈하기</td><td class="c on">✓</td><td class="c"></td><td class="c"></td></tr>
-<tr><td class="k">연산</td><td>세 자리 수까지 덧셈</td><td class="c"></td><td class="c"></td><td class="c on">✓</td></tr>
-<tr><td class="k">주산</td><td>1~4 놓기, 5 놓기</td><td class="c"></td><td class="c on">✓</td><td class="c on">✓</td></tr>
-<tr><td class="k">주산</td><td>6~9 놓기</td><td class="c"></td><td class="c on">✓</td><td class="c"></td></tr>
-<tr><td class="k">태양계</td><td>행성의 크기</td><td class="c on">✓</td><td class="c on">✓</td><td class="c"></td></tr>
-<tr><td class="k">태양계</td><td>행성의 거리</td><td class="c on">✓</td><td class="c"></td><td class="c"></td></tr>
-<tr><td class="k">태양계</td><td>행성의 특징</td><td class="c"></td><td class="c"></td><td class="c on">✓</td></tr>
-<tr><td class="k">우주</td><td>태양계에서 우주까지</td><td class="c"></td><td class="c on">✓</td><td class="c"></td></tr>
+<tr class="m"><th scope="rowgroup" rowspan="5">수</th><td>숫자 쓰기</td><td class="c"></td><td class="c"></td><td class="c"><i></i><span class="sr">했어요</span></td></tr>
+<tr class="m"><td>큰 수의 이름 (만, 억, 조, 경)</td><td class="c"><i></i><span class="sr">했어요</span></td><td class="c"><i></i><span class="sr">했어요</span></td><td class="c"><i></i><span class="sr">했어요</span></td></tr>
+<tr class="m"><td>큰 수의 이름 (해)</td><td class="c"></td><td class="c"></td><td class="c"><i></i><span class="sr">했어요</span></td></tr>
+<tr class="m"><td>영어로 큰 수 세기 (100해까지)</td><td class="c"></td><td class="c"></td><td class="c"><i></i><span class="sr">했어요</span></td></tr>
+<tr class="m"><td>늘 9씩 커지는 규칙 찾기</td><td class="c"></td><td class="c"><i></i><span class="sr">했어요</span></td><td class="c"></td></tr>
+<tr class="m"><th scope="rowgroup" rowspan="2">연산</th><td>행성의 순서로 덧셈하기</td><td class="c"><i></i><span class="sr">했어요</span></td><td class="c"></td><td class="c"></td></tr>
+<tr class="m"><td>세 자리 수까지 덧셈</td><td class="c"></td><td class="c"></td><td class="c"><i></i><span class="sr">했어요</span></td></tr>
+<tr class="a"><th scope="rowgroup" rowspan="2">주산</th><td>1~4 놓기, 5 놓기</td><td class="c"></td><td class="c"><i></i><span class="sr">했어요</span></td><td class="c"><i></i><span class="sr">했어요</span></td></tr>
+<tr class="a"><td>6~9 놓기</td><td class="c"></td><td class="c"><i></i><span class="sr">했어요</span></td><td class="c"></td></tr>
+<tr class="s"><th scope="rowgroup" rowspan="3">태양계</th><td>행성의 크기</td><td class="c"><i></i><span class="sr">했어요</span></td><td class="c"><i></i><span class="sr">했어요</span></td><td class="c"></td></tr>
+<tr class="s"><td>행성의 거리</td><td class="c"><i></i><span class="sr">했어요</span></td><td class="c"></td><td class="c"></td></tr>
+<tr class="s"><td>행성의 특징</td><td class="c"></td><td class="c"></td><td class="c"><i></i><span class="sr">했어요</span></td></tr>
+<tr class="s"><th scope="rowgroup" rowspan="1">우주</th><td>태양계에서 우주까지</td><td class="c"></td><td class="c"><i></i><span class="sr">했어요</span></td><td class="c"></td></tr>
 </tbody>
 </table>
-<footer>신사임당의 <a href="https://github.com/shinsaimdang/class-materials">수업 자료실</a></footer>
+</div>
 </main>
+<footer>
+<p>행성은 태양에서 가까운 순서예요. 사진 속 크기는 실제 비율이 아니에요.</p>
+<p>행성 사진(위키미디어 공용, 퍼블릭 도메인): 수성 NASA/Johns Hopkins APL/Carnegie Institution of Washington · 금성 NASA/JPL-Caltech · 지구 NASA/Apollo 17 crew · 화성 NASA/USGS · 목성 NASA, ESA, A. Simon (GSFC) · 토성 NASA/JPL/Space Science Institute · 천왕성 NASA/JPL-Caltech · 해왕성 NASA/JPL</p>
+<p>신사임당의 <a href="https://github.com/shinsaimdang/class-materials">수업 자료실</a></p>
+</footer>
 </body>
 </html>
