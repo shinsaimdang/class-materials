@@ -10,6 +10,14 @@
 
 🧮 **[주산 첫걸음 안내](abacus/README.md)** (주판 읽는 법, 배우는 순서, 놀이와 연구 결과)
 
+🪐 **[행성으로 셈하기](planet-math/README.md)** (수학·주산 활동지 4쪽)
+
+📅 **[1년은 무엇일까](one-year/README.md)** (과학 활동지 3쪽)
+
+🎲 **[주사위로 1극까지](dice-journey/README.md)** (놀이판과 활동지 6쪽)
+
+⭐ **[별 도미노](star-domino/README.md)** (무량대수까지 가는 영상과 이어 하기)
+
 ## 아이와 함께 보는 탐구 수업 영상
 
 집에서 바로 시작하고 싶다면 유튜브 **[신사임당의 영재 탐구실](https://www.youtube.com/@신사임당의영재탐구실)** 채널을 아이와 함께 봐 주세요. 깊이 생각하기를 좋아하는 유아를 위한 수학·과학 탐구 수업이에요.
@@ -20,6 +28,15 @@
 | **기본편 과학** · [태양계 가족을 만나요!](https://youtu.be/OFBOtlHyDZA) | 행성 이름과 차례를 카드와 몸으로 익히기 | 8분 49초 | [더 보기](https://www.youtube.com/playlist?list=PLIhKvO5l7fIU) |
 | **심화수업 수학** · [왜 늘 9씩 커질까?](https://youtu.be/u0WMlUAMgLE) | 돌을 옮기며 규칙을 찾고 까닭 말하기 | 15분 20초 | [더 보기](https://www.youtube.com/playlist?list=PLeTQs49XvcgM) |
 | **심화수업 과학** · [금성이 왜 더 뜨거울까?](https://youtu.be/A2Ng6qOyMPk) | 태양계 자료로 주장이 맞는지 검사하기 | 12분 34초 | [더 보기](https://www.youtube.com/playlist?list=PLBupFDedGpOk) |
+
+**큰 수와 주판 영상**
+
+| 영상 | 아이가 하는 일 |
+|---|---|
+| [데굴데굴 우주! 1부터 1극까지](https://youtu.be/unyE6vEp78c) | 천체를 만나며 큰 수 세기 |
+| [1부터 1000극까지 쭉~ (세로 영상)](https://youtube.com/shorts/KG3NAQKOrKU) · [영어](https://youtube.com/shorts/XIeLHNrsoA8) · [프랑스어](https://youtube.com/shorts/_VQAVFpO1XU) | 큰 수 이름을 이어서 듣기 |
+| [무량대수까지 가는 별 도미노](https://youtu.be/rzOyJl5Zs1c) · [자료](star-domino/README.md) | 0의 개수 세고 도미노 탐정 되기 |
+| [딱 1을 더했는데 주판알이 241개 움직인다고?](https://youtu.be/zEC-pHhYGFU) | 움직이는 주판알을 예상하고 까닭 찾기 |
 
 - **무엇부터 볼까요?** 기본편은 5~7세 첫 수업이에요. 기본편을 쉬워하거나 "왜?"를 자주 묻는 아이라면 심화수업으로 가요.
 - **준비물:** 기본편은 [첫날 수업 활동지](first-day/README.md)를 인쇄해 두면 좋아요. 수학편에는 바둑돌(콩이나 단추도 돼요)과 주판(종이 주판도 돼요), 심화수업 과학편에는 종이와 연필을 준비해요.

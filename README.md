@@ -13,6 +13,9 @@
 | 첫 수업에 바로 쓸 활동지와 교구가 필요할 때 | **[첫날 수업 자료](early-math/first-day/README.md)** (수학·주산·과학) | 5~7세 | 2시간 1회 | [PDF&nbsp;11쪽](early-math/first-day/first-day-pack.pdf?raw=true) |
 | 첫 주 동안 아이의 관심사를 알아볼 때 | **[첫 1주일 탐색 수업안](early-math/first-week/README.md)** (수학과 과학) | 5~7세 | 2시간씩 5일 | [PDF&nbsp;9쪽](early-math/first-week/first-week-plan.pdf?raw=true) |
 | 주판을 처음 가르칠 때 | **[주산 첫걸음 안내](early-math/abacus/README.md)** | 5~7세 | 5단계 | [PDF&nbsp;3쪽](early-math/abacus/abacus-guide.pdf?raw=true) |
+| 행성으로 더하기와 주판을 해 볼 때 | **[행성으로 셈하기](early-math/planet-math/README.md)** (수학·주산) | 5~7세 | 65분 | [PDF&nbsp;4쪽](early-math/planet-math/planet-math-sheets.pdf?raw=true) |
+| 새해와 1년의 뜻을 이야기할 때 | **[1년은 무엇일까](early-math/one-year/README.md)** (과학) | 5~7세 | 45분 | [PDF&nbsp;3쪽](early-math/one-year/one-year-sheets.pdf?raw=true) |
+| 큰 수를 주사위 놀이로 만날 때 | **[주사위로 1극까지](early-math/dice-journey/README.md)** (수학·주산·과학) | 5~7세 | 골라 하는 활동 5가지 | [PDF&nbsp;6쪽](early-math/dice-journey/dice-journey-sheets.pdf?raw=true) |
 | 무료 수학 놀이와 퍼즐을 찾을 때 | **[유아 수학 심화 자료 모음](early-math/README.md)** | 5세 안팎 | 골라 쓰는 링크 모음 | [PDF&nbsp;2쪽](early-math/early-math-resources.pdf?raw=true) |
 | 과학관 전시물로 탐구 수업을 할 때 | **[과학관 Sci-POP 활용 사례 발표](https://shinsaimdang.github.io/scipop/)** | 초·중·고 선생님 | 발표 자료 | [저장소](https://github.com/shinsaimdang/scipop) |
 
@@ -26,6 +29,15 @@
 | **기본편 과학** · [태양계 가족을 만나요!](https://youtu.be/OFBOtlHyDZA) | 행성 이름과 차례를 카드와 몸으로 익히기 | 8분 49초 | [더 보기](https://www.youtube.com/playlist?list=PLIhKvO5l7fIU) |
 | **심화수업 수학** · [왜 늘 9씩 커질까?](https://youtu.be/u0WMlUAMgLE) | 돌을 옮기며 규칙을 찾고 까닭 말하기 | 15분 20초 | [더 보기](https://www.youtube.com/playlist?list=PLeTQs49XvcgM) |
 | **심화수업 과학** · [금성이 왜 더 뜨거울까?](https://youtu.be/A2Ng6qOyMPk) | 태양계 자료로 주장이 맞는지 검사하기 | 12분 34초 | [더 보기](https://www.youtube.com/playlist?list=PLBupFDedGpOk) |
+
+**큰 수와 주판 영상**
+
+| 영상 | 아이가 하는 일 |
+|---|---|
+| [데굴데굴 우주! 1부터 1극까지](https://youtu.be/unyE6vEp78c) | 천체를 만나며 큰 수 세기 |
+| [1부터 1000극까지 쭉~ (세로 영상)](https://youtube.com/shorts/KG3NAQKOrKU) · [영어](https://youtube.com/shorts/XIeLHNrsoA8) · [프랑스어](https://youtube.com/shorts/_VQAVFpO1XU) | 큰 수 이름을 이어서 듣기 |
+| [무량대수까지 가는 별 도미노](https://youtu.be/rzOyJl5Zs1c) · [자료](early-math/star-domino/README.md) | 0의 개수 세고 도미노 탐정 되기 |
+| [딱 1을 더했는데 주판알이 241개 움직인다고?](https://youtu.be/zEC-pHhYGFU) | 움직이는 주판알을 예상하고 까닭 찾기 |
 
 영상과 함께 쓰는 활동지와 보는 방법은 [유아 수학 자료](early-math/README.md#아이와-함께-보는-탐구-수업-영상)에 있어요.
 
