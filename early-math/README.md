@@ -16,7 +16,9 @@
 
 🎲 **[주사위로 1극까지](dice-journey/README.md)** (놀이판과 활동지 6쪽)
 
-⭐ **[별 도미노](star-domino/README.md)** (무량대수까지 가는 영상과 이어 하기)
+🧮 **[주판알 도미노](abacus-domino/README.md)** (주산 활동지 2쪽)
+
+⭐ **[별 도미노](star-domino/README.md)** (무량대수까지 가는 영상과 활동지 1쪽)
 
 ## 아이와 함께 보는 탐구 수업 영상
 
@@ -36,7 +38,7 @@
 | [데굴데굴 우주! 1부터 1극까지](https://youtu.be/unyE6vEp78c) | 천체를 만나며 큰 수 세기 |
 | [1부터 1000극까지 쭉~ (세로 영상)](https://youtube.com/shorts/KG3NAQKOrKU) · [영어](https://youtube.com/shorts/XIeLHNrsoA8) · [프랑스어](https://youtube.com/shorts/_VQAVFpO1XU) | 큰 수 이름을 이어서 듣기 |
 | [무량대수까지 가는 별 도미노](https://youtu.be/rzOyJl5Zs1c) · [자료](star-domino/README.md) | 0의 개수 세고 도미노 탐정 되기 |
-| [딱 1을 더했는데 주판알이 241개 움직인다고?](https://youtu.be/zEC-pHhYGFU) | 움직이는 주판알을 예상하고 까닭 찾기 |
+| [딱 1을 더했는데 주판알이 241개 움직인다고?](https://youtu.be/zEC-pHhYGFU) · [자료](abacus-domino/README.md) | 움직이는 주판알을 예상하고 까닭 찾기 |
 
 - **무엇부터 볼까요?** 기본편은 5~7세 첫 수업이에요. 기본편을 쉬워하거나 "왜?"를 자주 묻는 아이라면 심화수업으로 가요.
 - **준비물:** 기본편은 [첫날 수업 활동지](first-day/README.md)를 인쇄해 두면 좋아요. 수학편에는 바둑돌(콩이나 단추도 돼요)과 주판(종이 주판도 돼요), 심화수업 과학편에는 종이와 연필을 준비해요.
