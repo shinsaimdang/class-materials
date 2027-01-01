@@ -18,6 +18,7 @@
 | 큰 수를 주사위 놀이로 만날 때 | **[주사위로 1극까지](early-math/dice-journey/README.md)** (수학·주산·과학) | 5~7세 | 골라 하는 활동 5가지 | [PDF&nbsp;6쪽](early-math/dice-journey/dice-journey-sheets.pdf?raw=true) |
 | 주판에서 규칙을 찾아볼 때 | **[주판알 도미노](early-math/abacus-domino/README.md)** (주산) | 5~7세 | 25분 | [PDF&nbsp;2쪽](early-math/abacus-domino/abacus-domino-sheets.pdf?raw=true) |
 | 극보다 더 큰 수가 궁금할 때 | **[별 도미노](early-math/star-domino/README.md)** (수학·과학) | 5~7세 | 15분 | [PDF&nbsp;1쪽](early-math/star-domino/star-domino-sheet.pdf?raw=true) |
+| 수 이름에 담긴 뜻이 궁금할 때 | **[수 이름의 뜻](early-math/number-names/README.md)** (수학) | 5~7세 | 15분 | [PDF&nbsp;1쪽](early-math/number-names/number-names-sheet.pdf?raw=true) |
 | 무료 수학 놀이와 퍼즐을 찾을 때 | **[유아 수학 심화 자료 모음](early-math/README.md)** | 5세 안팎 | 골라 쓰는 링크 모음 | [PDF&nbsp;2쪽](early-math/early-math-resources.pdf?raw=true) |
 | 과학관 전시물로 탐구 수업을 할 때 | **[과학관 Sci-POP 활용 사례 발표](https://shinsaimdang.github.io/scipop/)** | 초·중·고 선생님 | 발표 자료 | [저장소](https://github.com/shinsaimdang/scipop) |
 
@@ -39,6 +40,7 @@
 | [데굴데굴 우주! 1부터 1극까지](https://youtu.be/unyE6vEp78c) | 천체를 만나며 큰 수 세기 |
 | [1부터 1000극까지 쭉~ (세로 영상)](https://youtube.com/shorts/KG3NAQKOrKU) · [영어](https://youtube.com/shorts/XIeLHNrsoA8) · [프랑스어](https://youtube.com/shorts/_VQAVFpO1XU) | 큰 수 이름을 이어서 듣기 |
 | [무량대수까지 가는 별 도미노](https://youtu.be/rzOyJl5Zs1c) · [자료](early-math/star-domino/README.md) | 0의 개수 세고 도미노 탐정 되기 |
+| [불가사의가 수 이름? 만화로 보는 큰 수 이름의 뜻](https://youtu.be/rU1b9u7Ltrw) · [자료](early-math/number-names/README.md) | 이름의 뜻을 짐작하고 새 이름 짓기 |
 | [딱 1을 더했는데 주판알이 241개 움직인다고?](https://youtu.be/zEC-pHhYGFU) · [자료](early-math/abacus-domino/README.md) | 움직이는 주판알을 예상하고 까닭 찾기 |
 
 영상과 함께 쓰는 활동지와 보는 방법은 [유아 수학 자료](early-math/README.md#아이와-함께-보는-탐구-수업-영상)에 있어요.

@@ -20,6 +20,8 @@
 
 ⭐ **[별 도미노](star-domino/README.md)** (무량대수까지 가는 영상과 활동지 1쪽)
 
+🚂 **[수 이름의 뜻](number-names/README.md)** (만화 영상과 활동지 1쪽)
+
 ## 아이와 함께 보는 탐구 수업 영상
 
 집에서 바로 시작하고 싶다면 유튜브 **[신사임당의 영재 탐구실](https://www.youtube.com/@신사임당의영재탐구실)** 채널을 아이와 함께 봐 주세요. 깊이 생각하기를 좋아하는 유아를 위한 수학·과학 탐구 수업이에요.
@@ -38,6 +40,7 @@
 | [데굴데굴 우주! 1부터 1극까지](https://youtu.be/unyE6vEp78c) | 천체를 만나며 큰 수 세기 |
 | [1부터 1000극까지 쭉~ (세로 영상)](https://youtube.com/shorts/KG3NAQKOrKU) · [영어](https://youtube.com/shorts/XIeLHNrsoA8) · [프랑스어](https://youtube.com/shorts/_VQAVFpO1XU) | 큰 수 이름을 이어서 듣기 |
 | [무량대수까지 가는 별 도미노](https://youtu.be/rzOyJl5Zs1c) · [자료](star-domino/README.md) | 0의 개수 세고 도미노 탐정 되기 |
+| [불가사의가 수 이름? 만화로 보는 큰 수 이름의 뜻](https://youtu.be/rU1b9u7Ltrw) · [자료](number-names/README.md) | 이름의 뜻을 짐작하고 새 이름 짓기 |
 | [딱 1을 더했는데 주판알이 241개 움직인다고?](https://youtu.be/zEC-pHhYGFU) · [자료](abacus-domino/README.md) | 움직이는 주판알을 예상하고 까닭 찾기 |
 
 - **무엇부터 볼까요?** 기본편은 5~7세 첫 수업이에요. 기본편을 쉬워하거나 "왜?"를 자주 묻는 아이라면 심화수업으로 가요.
